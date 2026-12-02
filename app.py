@@ -118,7 +118,7 @@ def build_app():
             "This educational model was trained on synthetic "
             "support tickets. Predictions require human review."
         ),
-        allow_flagging="never",
+        flagging_mode="never",
     )
 
 
