@@ -676,6 +676,86 @@ to preserve the original file unchanged.
 
 
 
+
+
+\### Fresh-clone reproducibility verification
+
+
+
+The GitHub repository was cloned into a separate directory
+
+and a fresh Conda environment was created directly from
+
+environment.yml.
+
+
+
+Verification completed on December 2, 2026.
+
+
+
+Environment and quality checks:
+
+
+
+\- Python 3.12.16.
+
+\- PyTorch 2.15.0+cpu.
+
+\- Transformers 5.24.1.
+
+\- Gradio 6.32.0.
+
+\- Ruff formatting: 16 files already formatted.
+
+\- Ruff linting: All checks passed.
+
+\- Pytest: 49 passed in 27.54 seconds.
+
+
+
+All 36 experiments were reproduced in an isolated working
+
+directory using the fresh environment.
+
+
+
+Reproduction results:
+
+
+
+| Verification | Result |
+
+|---|---:|
+
+| Reproduced experiments | 36/36 |
+
+| Training epoch records | 54/54 |
+
+| Matched experimental configurations | 36/36 |
+
+| Maximum validation accuracy difference | 0.0 |
+
+| Mean validation accuracy difference | 0.0 |
+
+
+
+Every experimental configuration reproduced its original
+
+validation accuracy exactly on the same CPU hardware.
+
+
+
+The original submitted reports and published model were
+
+preserved. The held-out test and external evaluations
+
+were not repeated during reproduction.
+
+
+
+
+
 \## Limitations
 
 
