@@ -22,7 +22,7 @@ except ImportError:
         return function
 
 
-MODEL_ID = os.environ.get("MODEL", "model")
+MODEL_ID = os.environ.get("MODEL", "vedantaxe/lakeshore-ticket-sorter")
 MAX_LENGTH = 64
 
 LABELS = (
