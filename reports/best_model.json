@@ -1,0 +1,13 @@
+{
+  "method": "full",
+  "train_size": 300,
+  "seed": 22,
+  "epochs": 3,
+  "best_epoch": 2,
+  "learning_rate": 5e-05,
+  "batch_size": 16,
+  "val_accuracy": 0.9208333333333333,
+  "val_macro_f1": 0.9193666547105839,
+  "trainable_parameters": 66956548,
+  "seconds": 131.96158899995498
+}

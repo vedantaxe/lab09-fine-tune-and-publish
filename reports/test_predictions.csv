@@ -1,0 +1,241 @@
+ticket_id,text,label,majority_prediction,tfidf_prediction,distilbert_prediction,distilbert_correct
+70352,"Good morning, My invoice for July does not match the rides I took. Thank you.",billing,bike_fault,billing,billing,True
+70394,I walked to the corner of Union Station and every slot was taken.,station,bike_fault,station,station,True
+70933,"Good morning, The app says my phone number is already in use. This is the second time.",account,bike_fault,account,account,True
+70491,"To whom it may concern, The front light is broken so the bike is unsafe at night. Thanks.",bike_fault,bike_fault,bike_fault,bike_fault,True
+71162,"Hi, I was charged twice for my ride on Monday. This is the second time.",billing,bike_fault,billing,billing,True
+70585,"To whom it may concern, The terminal at Bloor and Bathurst does not accept my code. Thank you.",station,bike_fault,station,station,True
+70926,Why was I charged an unlock fee when I have an annual membership?,billing,bike_fault,billing,billing,True
+71083,I need help with my last ride. Thanks.,billing,bike_fault,billing,account,False
+70675,There is a $4.00 fee on my statement that I do not recognize. Thanks.,billing,bike_fault,billing,billing,True
+70768,There is a $12.00 fee on my statement that I do not recognize. Thanks.,billing,bike_fault,billing,billing,True
+70118,I was charged twice for my ride on last week. Thank you.,billing,bike_fault,billing,billing,True
+70879,"Hi, The seat on bike 5950 will not stay up and keeps sliding down. This is the second time.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70068,"Hello team, The dock light stayed red and my bike would not lock in. Thanks.",station,bike_fault,station,station,True
+70023,"Good morning, I am being aksed to pay for a trip I never finished.",billing,bike_fault,billing,billing,True
+70571,"Good morning, I forgot my password and the reset email never arrived. The chain came off during my ride. Please advise.",account,bike_fault,bike_fault,account,True
+70944,"To whom it may concern, The deposit hold on my card has not been released yet. Please advise.",billing,bike_fault,billing,billing,True
+70573,"Hello team, I am not happy with the service. This is the second time.",station,bike_fault,bike_fault,account,False
+70447,I am being asked to pay for a trip I never finished. Thank you.,billing,bike_fault,billing,billing,True
+70277,"Good morning, There is a $7.50 fee on my statement that I do not recognize.",billing,bike_fault,billing,billing,True
+70517,"Good morning, The dock light stayed red and my bike would not lock in.",station,bike_fault,station,station,True
+70854,"To whom it may concern, The pedal fell off after I rode it for a few blocks. Please advise.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70045,"Hi, The chain came off during my ride. The receipt for my monthly pass shows the wrong price.",bike_fault,bike_fault,billing,bike_fault,True
+70226,The dock light stayed red and my bike would not lock in.,station,bike_fault,station,station,True
+70081,"To whom it may concern, The terminal at Distillery District does not accept my code.",station,bike_fault,station,station,True
+70644,"To whom it may concern, My credit card was billed $7.50 but the ride only lasted 31 minutes. This is the second time.",billing,bike_fault,billing,billing,True
+70642,"Hi, The amount taken from my bank is higher than what the app promised. Thanks.",billing,bike_fault,billing,billing,True
+71079,"Hello team, I am bieng asked to pay for a trip I never finished.",billing,bike_fault,billing,billing,True
+70026,"Good morning, My invoice for September does not match the rides I took. Please advise.",billing,bike_fault,billing,billing,True
+70708,"To whom it may concern, The pedal fell off after I rode it for a few blocks. Thank you.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70913,"Good morning, The brakes on bike 4517 are squeaking and feel weak. Please advise.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70876,I cancelled my pass but I was still billed this month. I walked to the corner of Liberty Village and every slot was taken. Thanks.,billing,bike_fault,billing,billing,True
+70025,"Good morning, Something rattles loudly every time I go over a bump. Thank you.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70054,"Hi, The wheel wobbles and the steering feels unsafe. The app says my phone number is already in use. This is the second time.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70064,"Good morning, How do I delete my account and my data?",account,bike_fault,account,account,True
+71070,"Good morning, I am being asked to pay for a trip I never finished. Thank you.",billing,bike_fault,billing,billing,True
+70177,"Hi, The deposit hold on my card has not been released yet. This is the second time.",billing,bike_fault,billing,billing,True
+70965,"To whom it may concern, The stand near Distillery District has an unreadable panel.",station,bike_fault,station,station,True
+70918,"Good morning, Nothing works the way it should.",station,bike_fault,billing,billing,False
+70897,"Good morning, This happened again today.",station,bike_fault,bike_fault,bike_fault,False
+70672,The post that locks the bike clicks but never lets go. I cannot log in to the app after the update.,station,bike_fault,account,account,False
+70359,The gears will not shift on bike 8162. This is the second time.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70560,"Good morning, I want to switch from a monthly pass to an annual membership.",account,bike_fault,billing,billing,False
+70983,I am not happy with the service. This is the sceond time.,billing,bike_fault,bike_fault,account,False
+70771,I need help with my last ride. Thank you.,station,bike_fault,station,account,False
+70366,"To whom it may concern, Please change the email address on my account.",account,bike_fault,account,account,True
+70212,The pedal fell off after I rode it for a few blocks. How do I delete my account and my data? This is the second time.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70804,Please refund the overage charge from Friday.,billing,bike_fault,billing,billing,True
+70956,"Hello team, The stand near Queen and Spadina has an unreadable panel. This is the second time.",station,bike_fault,station,station,True
+70949,I need help with my last ride.,bike_fault,bike_fault,billing,account,False
+70506,"It was hard to push the carnks around, like something was stuck.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70757,"Hello team, My student discount has disappeared from my profile.",account,bike_fault,account,account,True
+71180,"Hello team, I am not happy with the service. This is the second time.",billing,bike_fault,bike_fault,account,False
+70275,The station at Harbourfront is full and I could not return my bike. My credit card was billed $4.00 but the ride only lasted 26 minutes. This is the second time.,station,bike_fault,station,station,True
+70670,"Hello team, Please look into this as soon as possible. This is the second time.",account,bike_fault,billing,billing,False
+70691,I need help with my last ride. Thanks.,station,bike_fault,billing,account,False
+71143,"Hello team, Please refund the overage charge from last week. My membership shows as expired but I renewed it. Thanks.",billing,bike_fault,billing,billing,True
+70001,"To whom it may concern, The dock at Bloor and Bathurst wuold not release the bike.",station,bike_fault,station,station,True
+70439,"Hello team, I am not happy with the service.",bike_fault,bike_fault,bike_fault,account,False
+71027,Something is wrong and I do not know who to ask.,billing,bike_fault,station,station,False
+70414,"Good morning, The pedal fell off after I rode it for a few blocks. Thank you.",bike_fault,bike_fault,bike_fault,bike_fault,True
+71052,"Hello team, I want to switch from a monthly pass to an annual membership. This is the second time.",account,bike_fault,billing,billing,False
+70386,"Good morning, Please refnud the overage charge from Monday.",billing,bike_fault,billing,billing,True
+70290,"Hello team, The cycle pulled to one side the whole way and I nealry fell. Please advise.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70084,"Hi, The receipt for my monthly pass shows the wrong price. Thanks.",billing,bike_fault,billing,billing,True
+70138,"To whom it may concern, Please look into this as soon as possible. Thanks.",bike_fault,bike_fault,billing,billing,False
+70367,"Hi, I was charged twice for my ride on Friday. Please advise.",billing,bike_fault,billing,billing,True
+70173,My membership shows as expired but I renewed it. Thank you.,account,bike_fault,account,account,True
+70336,"Hi, The sign-in screen keeps going in circles. This is the second time.",account,bike_fault,account,account,True
+70973,"Hello team, Please refund the overage charge from Sunday.",billing,bike_fault,billing,billing,True
+71023,"Good morning, The bell is missing and the handlebar is loose. This is the second time.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70463,"Hi, The bell is missing and the handlebar is loose. My membership shows as expired but I renewed it. This is the second time.",bike_fault,bike_fault,bike_fault,bike_fault,True
+71041,The dock light stayed red and my bike would not lock in. Thanks.,station,bike_fault,station,station,True
+71102,"Hello team, The wheel wobbles and the steering feels unsafe. Please advise.",bike_fault,bike_fault,bike_fault,bike_fault,True
+71174,"Good morning, The station at Queen and Spadina has been empty all week.",station,bike_fault,station,station,True
+70440,"Good morning, The station at Liberty Village has been empty all week. My membership shows as expired but I renewed it. Thank you.",station,bike_fault,station,station,True
+70607,"Hello team, Please refund the overage charge from Friday. Thanks.",billing,bike_fault,billing,billing,True
+70507,The deposit hold on my card has not been released yet. There were no bikes available at Harbourfront this morning. Thanks.,billing,bike_fault,billing,billing,True
+70232,The app says my phone number is already in use.,account,bike_fault,account,account,True
+70428,"Hello team, My student discount has disappeared from my profile. This is the second time.",account,bike_fault,account,account,True
+70678,Nothing works the way it should. Thank you.,billing,bike_fault,billing,account,False
+70722,This happened again today.,account,bike_fault,bike_fault,bike_fault,False
+70372,"Hello team, Can I transfer my plan to my partner? This is the second time.",account,bike_fault,account,account,True
+70056,I am not happy with the service. Thank you.,station,bike_fault,bike_fault,account,False
+71030,The bell is missing and the handlebar is loose. This is the second time.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70765,"To whom it may concern, Something is wrong and I do not know who to ask. This is the second time.",bike_fault,bike_fault,station,station,False
+70036,"To whom it may concern, The stand near Union Station has an unreadable panel. Thank you.",station,bike_fault,station,station,True
+71115,"Hi, It was hard to push the cranks around, like something was stuck.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70747,"Good morning, The amount taken from my bank is higher than what the app promised.",billing,bike_fault,billing,billing,True
+71099,"Hello team, My invoice for August does not match the rides I took.",billing,bike_fault,billing,billing,True
+70864,"Hi, Something is wrong and I do not know who to ask.",station,bike_fault,station,station,True
+70333,I walked to the corner of Union Station and every slot was taken. This is the second time.,station,bike_fault,station,station,True
+70043,"To whom it may concern, The dock at Distillery District would not release the bike. Thank you.",station,bike_fault,station,station,True
+71026,"Good morning, The bay where I parked the cycle never confirmed that I had returned it.",station,bike_fault,station,station,True
+70671,"Hello team, Please change the email address on my account. Please advise.",account,bike_fault,account,account,True
+70412,"To whom it may concern, I want to switch from a monthly pass to an annual membership.",account,bike_fault,account,account,True
+70027,The bay where I parked the cycle never confirmed that I had returned it. My membership shows as expired but I renewed it.,station,bike_fault,station,station,True
+70281,"To whom it may concern, My invoice for May does not match the rides I took. Thanks.",billing,bike_fault,billing,billing,True
+70433,I forgot my password and the reset email never arrived.,account,bike_fault,account,account,True
+70696,The stand near Harbourfront has an unreadable panel. Thank you.,station,bike_fault,station,station,True
+70137,"Hlelo team, I would like to pause my plan while I am away for the summer. Thank you.",account,bike_fault,account,account,True
+71061,I never got the verification code on my phone.,account,bike_fault,account,account,True
+70962,Why was I chagred an unlock fee when I have an annual membership? Please advise.,billing,bike_fault,billing,billing,True
+70542,"Hello team, Nothing was left to ride near Distillery District during rush hour. Somebody deducted money from me again after I returned the cycle on time. This is the second time.",station,bike_fault,station,station,True
+70937,The dock light stayed red and my bike would not lock in.,station,bike_fault,station,station,True
+70135,"Hi, I am not hpapy with the service. Thanks.",station,bike_fault,bike_fault,account,False
+71153,"Hi, I cannot log in to the app after the update. The terminal at High Park does not accept my code. Thanks.",account,bike_fault,station,account,True
+70438,"Good morning, Something is wrong and I do not know who to ask. This is the second time.",bike_fault,bike_fault,station,station,False
+70315,"Good morning, I was charged twice for my ride on Friday.",billing,bike_fault,billing,billing,True
+71187,There were no bikes available at Bloor and Bathurst this morning. Thanks.,station,bike_fault,station,station,True
+70809,"Good morning, My profile name is spelled wrong.",account,bike_fault,account,account,True
+70421,"Hi, The bell is missing and the handlebar is loose. This is the second time.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70328,Something is wrong and I do not know who to ask. Thanks.,account,bike_fault,station,station,False
+70381,"Hi, Something rattles loudly every time I go over a bump.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70199,The kickstand snapped and the bicycle keeps falling over. Thank you.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70437,"Hi, The front light is broken so the bike is unsafe at night. Thank you.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70168,The receipt for my monthly pass shows the wrong price. The gears will not shift on bike 1474. Thanks.,billing,bike_fault,billing,billing,True
+70234,The cycle pulled to one side the whole way and I nearly fell. My profile name is spelled wrong. Thank you.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70123,The kickstand snapped and the bicycle keeps falling over. Thank you.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70710,Please look into this as soon as possible. Thanks.,billing,bike_fault,billing,billing,True
+70930,"Hi, It was hard to push the cranks around, like something was stuck. Thank you.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70342,"To whom it may concern, The deposit hold on my card has not been released yet.",billing,bike_fault,billing,billing,True
+70122,The rear tire on bike 2713 was flat when I unlocked it. How do I delete my account and my data? Thanks.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70429,"Good morning, I never got the verification code on my phone.",account,bike_fault,account,account,True
+70754,I am being asked to pay for a trip I never finished. Please advise.,billing,bike_fault,billing,billing,True
+70107,My profile name is spelled wrong.,account,bike_fault,account,account,True
+70191,"Good morning, Something rattles loudly every time I go over a bump.",bike_fault,bike_fault,bike_fault,bike_fault,True
+71124,"Hi, My invoice for August does not match the rides I took. Please advise.",billing,bike_fault,billing,billing,True
+70059,The dock at Riverdale Park would not release the bike.,station,bike_fault,station,station,True
+70382,"To whom it may concern, The pedal fell off after I rode it for a few blocks. This is the second time.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70776,"Hi, The dock light stayed red and my bike would not lock in. Thank you.",station,bike_fault,station,station,True
+71155,"Hello team, I cancelled my pass but I was still billed this month.",billing,bike_fault,billing,billing,True
+70215,"Good morning, The brakes on bike 3535 are squeaking and feel weak. Please advise.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70651,"To whom it may concern, I need help with my last ride.",account,bike_fault,account,account,True
+70114,"Hello team, This happened again today.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70791,"Good morning, It was hard to push the cranks around, like something was stuck. Thanks.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70856,"Hello team, I never got the verification code on my phone.",account,bike_fault,account,account,True
+70286,"To whom it may concern, The bay where I parked the cylce never confirmed that I had returned it. Thanks.",station,bike_fault,station,station,True
+70760,"To whom it may concern, Please change the email address on my account. The deposit hold on my card has not been released yet. Thanks.",account,bike_fault,billing,account,True
+70261,The front light is broken so the bike is unsafe at night. Please advise.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70979,"Good morning, I need help with my last ride. Please advise.",station,bike_fault,billing,account,False
+70418,"Good morning, Nothing works the way it should. Thank you.",billing,bike_fault,billing,account,False
+70145,"Good morning, I am being asked to pay for a trip I never finished. Thanks.",billing,bike_fault,billing,billing,True
+70667,"To whom it may concern, I cannot log in to the app after the update.",account,bike_fault,account,account,True
+71092,"Good morning, The bell is missing and the handlebar is loose.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70978,"Hi, The wheel wobbles and the steering feels unsafe. Please advise.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70703,The kickstand snapped and the bicycle keeps falling over. Thank you.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70744,I am not happy with the service. Thanks.,station,bike_fault,bike_fault,account,False
+70821,"Good morning, The terminal at Harbourfront does not accept my code. This is the second time.",station,bike_fault,station,station,True
+70287,"To whom it may concern, Please change the email address on my account. This is the second time.",account,bike_fault,account,account,True
+71145,"To whom it may concern, There were no bikes aavilable at Bloor and Bathurst this morning.",station,bike_fault,station,station,True
+70717,"Hi, The station at Distillery District has been empty all week. Please advise.",station,bike_fault,station,station,True
+70398,Nothing was left to ride near Liberty Village during rush hour. Please advise.,station,bike_fault,station,station,True
+70764,"Hello team, Please look into this as soon as possible.",account,bike_fault,billing,billing,False
+71093,"To whom it may concern, The gears will not shift on bike 9436. Please advise.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70403,"Hi, There is a $4.00 fee on my statement that I do not recognize. Thank you.",billing,bike_fault,billing,billing,True
+71176,"Good morning, The kiosk screen at Riverdale Park is frozen. This is the second time.",station,bike_fault,station,station,True
+70549,My membership shows as expired but I renewed it.,account,bike_fault,account,account,True
+70479,"Good morning, The sign-in screen keeps going in circles.",account,bike_fault,account,account,True
+70666,"Hi, The kickstand snapped and the bicycle keeps falling over. Thank you.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70048,"Hi, This happened again today.",station,bike_fault,bike_fault,bike_fault,False
+70021,"Good morning, The front light is broken so the bike is unsafe at night. Thank you.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70029,Please look into this as soon as possible. Thank you.,bike_fault,bike_fault,billing,billing,False
+70623,"Hello team, The cycle pulled to one side the whole way and I nearly fell. Please advise.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70242,The app says my phone number is already in use. Thank you.,account,bike_fault,account,account,True
+70639,The wheel wobbles and the steering feels unsafe. I walked to the corner of Harbourfront and every slot was taken. Thank you.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70615,The station at High Park has been emtpy all week.,station,bike_fault,station,station,True
+70188,"Hello team, The kiosk screen at Bloor and Bathurst is frozen. I was charged twice for my ride on Tuesday.",station,bike_fault,station,station,True
+70780,I walked to the corner of Union Station and every slot was taken. How do I delete my account and my data? Thanks.,station,bike_fault,station,station,True
+70515,How do I delete my account and my data?,account,bike_fault,account,account,True
+70307,The wheel wobbles and the steering feels unsafe. Thank you.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70331,My student discount has disappeared from my profile.,account,bike_fault,account,account,True
+70050,"Hello team, The station at Liberty Village has been empty all week. The pedal fell off after I rode it for a few blocks. Thank you.",station,bike_fault,bike_fault,station,True
+70923,"Hello team, How do I delete my account and my data?",account,bike_fault,account,account,True
+70014,"To whom it may concern, The bell is missing and the handlebar is loose.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70257,"Hi, This happened again today. Please advise.",account,bike_fault,bike_fault,bike_fault,False
+70877,I walked to the corner of High Park and every slot was taken. Thanks.,station,bike_fault,station,station,True
+70909,"Good morning, The app says my phone number is already in use. Thanks.",account,bike_fault,account,account,True
+70087,"Hi, Something is wrong and I do not know who to ask.",station,bike_fault,station,station,True
+71071,"Hello team, Can I transfer my plan to my partner? Thank you.",account,bike_fault,account,account,True
+70505,The rear tire on bike 5066 was flat when I unlocked it.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70301,The brakes on bike 8013 are squeaking and feel weak. Thank you.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70762,"Good morning, The pedal fell off after I rode it for a few blocks.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70298,"To whom it may concern, The wheel wobbles and the steering feels unsafe.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70947,"Hello team, My invoice for September does not match the rides I took. Thank you.",billing,bike_fault,billing,billing,True
+70327,Please look into this as soon as possible. Thanks.,bike_fault,bike_fault,billing,billing,False
+70457,Can you add more docks at Union Station? It is always full. This is the second time.,station,bike_fault,station,station,True
+71104,"Good morning, I walked to the corner of High Park and every slot was taken. Thank you.",station,bike_fault,station,station,True
+70798,"Hello team, There is a $15.00 fee on my statement that I do not recognize. Thank you.",billing,bike_fault,billing,billing,True
+70939,The wheel wobbles and the steering feels unsafe. Thanks.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70157,"Good morning, The pedal fell off after I rode it for a few blocks. Please advise.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70659,I forgot my password and the reset email never arrived. Thanks.,account,bike_fault,account,account,True
+70453,"To whom it may concern, The kiosk screen at High Park is frozen.",station,bike_fault,station,station,True
+70594,"Good morning, Please refund the overage charge from Monday. Thanks.",billing,bike_fault,billing,billing,True
+70024,The front light is broken so the bike is unsafe at night. Thanks.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70761,The sign-in screen keeps going in circles. The bay where I parked the cylce never confirmed that I had returned it.,account,bike_fault,station,station,False
+70714,"Hello team, There is a $12.00 fee on my statement that I do not recognize. Thanks.",billing,bike_fault,billing,billing,True
+70220,"Hi, The chain came off during my ride.",bike_fault,bike_fault,bike_fault,bike_fault,True
+71056,"Hi, There were no bikes available at Liberty Village this morning. This is the second time.",station,bike_fault,station,station,True
+71129,"Hi, Something rattles loudly every time I go over a bump.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70529,"Hi, Please change the email address on my account.",account,bike_fault,account,account,True
+70860,The stand near Distillery District has an unreadable panel. This is the second time.,station,bike_fault,station,station,True
+70094,"Good morning, The bay where I parked the cycle never confirmed that I had returned it. This is the second time.",station,bike_fault,station,station,True
+70217,I cannot log in to the app after the update. Thanks.,account,bike_fault,account,account,True
+70852,The wheel wobbles and the steering feels unsafe. This is the second time.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70271,"Hello team, I need help with my last ride. This is the second time.",account,bike_fault,billing,account,True
+70704,"Good morning, The bell is missing and the handlebar is loose. Thank you.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70063,"To whom it may concern, There is a $7.50 fee on my statement that I do not recognize. This is the second time.",billing,bike_fault,billing,billing,True
+71091,The seat on bike 6530 will not stay up and keeps sliding down. The amount taken from my bank is higher than what the app promised.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70784,"To whom it may concern, The wheel wobbles and the steering feels unsafe. Thanks.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70669,The cycle pulled to one side the whole way and I nearly fell. I am being asked to pay for a trip I never finished.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70540,I am not happy with the service. Thanks.,station,bike_fault,bike_fault,account,False
+70228,"Good morning, Can you add more docks at High Park? It is always full.",station,bike_fault,station,station,True
+70736,The brakes on bike 5639 are squeaking and feel weak.,bike_fault,bike_fault,bike_fault,bike_fault,True
+71076,"Hi, The gears will not shift on bike 5373.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70728,"Hello team, I walked to the corner of Distillery District and every slot was taken. This is the second time.",station,bike_fault,station,station,True
+70259,"Good morning, The kiosk screen at Harbourfront is frozen.",station,bike_fault,station,station,True
+70932,I was charged twice for my ride on Saturday. Please advise.,billing,bike_fault,billing,billing,True
+70604,"Good morning, My membership shows as expired but I renewed it. Please advise.",account,bike_fault,account,account,True
+70611,"Hi, Somebody deducted money from me again after I returned the cycle on time. Nothing was left to ride near Harbourfront during rush hour. This is the second time.",billing,bike_fault,station,billing,True
+71025,"To whom it may concern, My credit card was billed $15.00 but the ride only lasted 19 minutes.",billing,bike_fault,billing,billing,True
+70779,I cannot log in to the app after the update. This is the second time.,account,bike_fault,account,account,True
+70133,"Good morning, I never got the verification code on my phone. Please advise.",account,bike_fault,account,account,True
+70546,"To whom it may concern, Why was I charged an unlock fee when I have an annual membership? This is the second time.",billing,bike_fault,billing,billing,True
+71039,"Good morning, The pedal fell off after I rode it for a few blocks. Thanks.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70574,The rear tire on bike 9023 was flat when I unlocked it. This is the second time.,bike_fault,bike_fault,bike_fault,bike_fault,True
+70009,"Hi, It was hard to push the cranks around, like something was stuck. Thanks.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70175,"Hi, My credit card was billed $7.50 but the ride only lasted 9 minutes. This is the second time.",billing,bike_fault,billing,billing,True
+70197,"Hello team, Is it normal that my subscription cost went up without notice?",billing,bike_fault,billing,billing,True
+70772,"Hello team, The station at Queen and Spadina is full and I could not return my bike. Thank you.",station,bike_fault,station,station,True
+70302,"Hi, I cancelled my pass but I was still billed this month. This is the second time.",billing,bike_fault,billing,billing,True
+70289,There were no bikes available at Harbourfront this morning.,station,bike_fault,station,station,True
+70166,"Hello team, I want to switch from a monthly pass to an annual membership. This is the second time.",account,bike_fault,billing,billing,False
+70525,"To whom it may concern, The post that locks the bike clicks but never lets go. Thanks.",station,bike_fault,station,station,True
+70689,I never got the verification code on my phone.,account,bike_fault,account,account,True
+70931,"To whom it may concern, Nothing was left to ride near Queen and Spadina during rush hour. Thanks.",station,bike_fault,station,station,True
+70055,The stand near Distillery District has an unreadable panel. Thanks.,station,bike_fault,station,station,True
+70205,"Hi, The dock at Bloor and Bathurst would not release the bike.",station,bike_fault,station,station,True
+70013,"To whom it may concern, There were no bikes available at Riverdale Park this morning. Thank you.",station,bike_fault,station,station,True
+70308,"To whom it may concern, The wheel wobbles and the steering feels unsafe. Please advise.",bike_fault,bike_fault,bike_fault,bike_fault,True
+70240,The station at Union Station is full and I could not return my bike. Please refund the overage charge from Friday.,station,bike_fault,station,station,True
