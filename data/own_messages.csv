@@ -1,0 +1,41 @@
+text,label
+"Why did you take another $12 from my bank today?",billing
+"I paid using my debit card but the transaction appears twice.",billing
+"Still waiting for my money back after nine days.",billing
+"There is an extra fee on my receipt that nobody explained.",billing
+"My promotional code worked but I ended up paying the full amount.",billing
+"The payment keeps failing even though I have enough money.",billing
+"Can someone check where my refnd went?",billing
+"I barely rode for five minutes and the amount seems way too high.",billing
+"The total on my invoice doesn't match my bank statement.",billing
+"I haven't rented anything this week but money was taken from my card.",billing
+"The back brake barely responds when I squeeze it.",bike_fault
+"Rear tyre was completely flat.",bike_fault
+"One of the pedals came off while I was cycling.",bike_fault
+"The handlebar keeps turning even when the front wheel stays straight.",bike_fault
+"My bicycle chain got jammed halfway through the journey.",bike_fault
+"The saddle is tilted forward and I couldn't adjust it.",bike_fault
+"Bell doesnt ring at all.",bike_fault
+"The front wheel was rubbing against the metal frame.",bike_fault
+"The electric assistance stopped working halfway up a hill.",bike_fault
+"There was a weird grinding sound whenever I started pedalling.",bike_fault
+"I went to the pickup point this morning and couldn't find a single bicycle.",station
+"Every parking spot was occupied when I arrived.",station
+"The locking mechanism at the rental point seems jammed.",station
+"The payment machine outside the station has a cracked display.",station
+"The entire rental location was blocked by construction barriers.",station
+"The map showed six available bicycles but there were actually none.",station
+"Slot number seven looks damaged and cannot hold a bicycle properly.",station
+"I cant find the new pickup location on the map.",station
+"The touchscreen at the rental point isn't responding to anything.",station
+"The bicycle is stuck inside the parking rack despite scanning the code.",station
+"Forgot my password and need help getting back in.",account
+"I enter the correct credentials but it sends me back to the sign-in page.",account
+"Can I replace my old university email with my personal one?",account
+"I got a new mobile number and need to update my details.",account
+"I am moving out of Toronto and want to end my membership.",account
+"How can I upgrade my existing subscription?",account
+"Please remove my personal information from your system.",account
+"The verification code isnt arriving on my phone.",account
+"My surname is spelled incorrectly on my profile.",account
+"My profile got locked after several unsuccessful login attempts.",account
