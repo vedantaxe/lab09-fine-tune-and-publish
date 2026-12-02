@@ -131,7 +131,7 @@ def build_model_card(results: dict) -> str:
             "",
             "- The 40 external evaluation messages were generated using ChatGPT.",
             "- They were retained without independent student rewriting.",
-            "- The external results do not satisfy the independent-authorship requirement.",
+            "- External results do not meet the independent-authorship requirement.",
             "- External evaluation results should therefore be treated as preliminary.",
             "- The selected 300 training rows contain 288 unique message texts.",
             "- 28 validation rows and 25 test rows exactly match training texts.",
